@@ -1,0 +1,7 @@
+# 构建产物
+bin/
+obj/
+publish-*/
+
+# 运行数据（应用列表、图标、设置）
+LauncherData/
